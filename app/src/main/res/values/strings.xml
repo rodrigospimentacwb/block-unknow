@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">BlockUnknown</string>
+    <string name="status_active">✅ Ativo</string>
+    <string name="status_inactive">❌ Inativo</string>
+    <string name="permission_granted">✅ Concedida</string>
+    <string name="permission_denied">❌ Negada</string>
+    <string name="blocking_active">🟢 BLOQUEANDO chamadas desconhecidas</string>
+    <string name="blocking_inactive">🔴 NÃO está bloqueando</string>
+    <string name="status_template">Serviço de triagem: %1$s\nPermissão de contatos: %2$s\n\n%3$s</string>
+    <string name="btn_activate">Ativar serviço de triagem</string>
+    <string name="btn_permission">Conceder acesso aos contatos</string>
+    <string name="hint_block_number">Digite um número para bloquear (ex: +55...)</string>
+    <string name="btn_save_test">Salvar Número de Teste</string>
+    <string name="test_number_cleared">Número de teste removido</string>
+    <string name="test_number_saved">Número de teste salvo!</string>
+    <string name="title_test_numbers">Números de teste bloqueados:</string>
+    <string name="btn_remove">Remover</string>
+</resources>
